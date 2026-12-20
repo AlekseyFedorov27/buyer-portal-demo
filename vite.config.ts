@@ -3,5 +3,5 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  base: 'buyer-portal-vue'
+  base: '/buyer-portal-demo/'
 })
