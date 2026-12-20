@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { Download, FileText, Info } from 'lucide-vue-next'
 defineProps<{ invoiceNumber: string; total: string; paymentLabel: string }>()
-const invoiceUrl = '/materials/invoice-demo.pdf'
+const pdfUrl = `${import.meta.env.BASE_URL}materials/invoice-demo.pdf`
+
 </script>
 
 <template>
@@ -21,7 +22,7 @@ const invoiceUrl = '/materials/invoice-demo.pdf'
       <span class="payment-dot" :class="{ 'is-paid': paymentLabel === 'Оплачено' }"></span>
       <span>{{ paymentLabel }}</span>
     </div>
-    <a class="download-button" :href="invoiceUrl" download="invoice-DEMO-853933.pdf">
+    <a class="download-button" :href="pdfUrl" download="invoice-DEMO.pdf">
       <Download :size="17" />
       Скачать счёт PDF
     </a>
